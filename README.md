@@ -1,6 +1,6 @@
 # ESP32 Salt Level Monitor (MicroPython)
 
-Monitor salt height with an HC-SR04 on ESP32 and email when the level is low.
+This application is to use in combination with a water softener using salt bricks. Monitor salt height with an HC-SR04 on ESP32 and email when the level is low.
 
 ## Wiring
 - HC-SR04 VCC → 5V, GND → GND
